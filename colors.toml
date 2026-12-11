@@ -1,44 +1,45 @@
 # Daniel Boone — Cumberland Gap Frontier Theme for Omarchy (Dark)
-# Grounded in Appalachian twilight pine, river mist, Kentucky parchment,
-# campfire amber, torchlight vermilion, Blue Ridge slate, and sunset rose.
+# Strictly locked to deep Appalachian frontier tones:
+# hollow pine-black, candlelit Kentucky parchment, hearth ember, campfire amber,
+# tarnished brass, Cumberland hemlock, dark river pine, twilight ridge slate, and oiled walnut.
 
 mode                     = "dark"
 
 # Signal, selection and muted surfaces
-accent                   = "#d9924c"
-selection                = "#2f3d33"
-muted                    = "#5c665a"
+accent                   = "#d47a32"
+selection                = "#232e24"
+muted                    = "#595f53"
 
-# Grounds — Cumberland forest shadow & weathered timber
-background               = "#1a201b"
-dark_background          = "#141915"
-darker_background        = "#0e120f"
-lighter_background       = "#242d26"
+# Grounds — Appalachian hollow & deep pine-black
+background               = "#0d100d"
+dark_background          = "#080a08"
+darker_background        = "#050605"
+lighter_background       = "#171d17"
 
 # Foregrounds — candlelit Kentucky parchment & ridge mist
-foreground               = "#e4ddce"
-dark_foreground          = "#8c9484"
-light_foreground         = "#c7c0ad"
-bright_foreground        = "#f5f0e6"
+foreground               = "#ebe3d2"
+dark_foreground          = "#8b8f7f"
+light_foreground         = "#cfc6b2"
+bright_foreground        = "#f7f2e7"
 
-# Window borders — campfire amber into Cumberland pine
-hyprland_active_border   = "rgba(d9924cee) rgba(7fa074ee) 45deg"
-hyprland_inactive_border = "rgba(2f3d33cc)"
+# Window borders — campfire amber into Cumberland hemlock
+hyprland_active_border   = "rgba(d47a32ff) rgba(638556ff) 45deg"
+hyprland_inactive_border = "rgba(232e24cc)"
 
-# ANSI / semantic palette — sampled from the Cumberland Gap stills
-red                      = "#c9614a"  # torchlight ember & clay vermilion
-orange                   = "#d98245"  # hearth fire & powder flash
-yellow                   = "#dfb46b"  # tallow candlelight & brass compass
-green                    = "#7fa074"  # Cumberland spruce & valley moss
-cyan                     = "#6a9b96"  # misty twilight river teal
-blue                     = "#6e8ca0"  # Appalachian Blue Ridge dusk
-magenta                  = "#c47a74"  # hilltop sunset rose
-brown                    = "#946542"  # walnut stock & powder horn
+# ANSI / semantic palette — strictly locked to frontier earth, fire, pine & slate
+red                      = "#b8472e"  # fort torch ember & iron rust
+orange                   = "#d47a32"  # campfire & hearth flame
+yellow                   = "#d9a44e"  # tallow candlelight & tarnished brass
+green                    = "#638556"  # Cumberland hemlock & valley spruce
+cyan                     = "#4f7a73"  # deep misty river pine
+blue                     = "#5e7a84"  # twilight Blue Ridge slate
+magenta                  = "#a85644"  # burnt clay & dusk horizon
+brown                    = "#875734"  # oiled walnut stock & buckskin
 
 # Bright variants
-bright_red               = "#e0785f"  # bright fort torch ember
-bright_yellow            = "#f0cc86"  # bright candle flame
-bright_green             = "#9bb88e"  # sunlit canopy mist
-bright_cyan              = "#88b8b3"  # dawn river haze
-bright_blue              = "#8eaac0"  # high Blue Ridge haze
-bright_magenta           = "#dba099"  # sunset horizon blush
+bright_red               = "#d46042"  # leaping torch flame
+bright_yellow            = "#ebd084"  # lit tallow wick
+bright_green             = "#82a372"  # sunlit canopy moss
+bright_cyan              = "#6d9991"  # dawn river mist
+bright_blue              = "#7c98a3"  # misty ridge crest
+bright_magenta           = "#c7745e"  # sunset horizon clay

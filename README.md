@@ -1,8 +1,8 @@
 # Daniel Boone
 
-A dark **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), inspired by [Pax's Daniel Boone & The Cumberland Gap series](https://x.com/1776pax/status/2131213090796515689).
+A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), inspired by [Pax's Daniel Boone & The Cumberland Gap series](https://x.com/1776pax/status/2131213090796515689).
 
-Grounded in Cumberland twilight pine (`#1a201b`), candlelit Kentucky parchment (`#e4ddce`), campfire amber (`#d9924c`), torchlight vermilion (`#c9614a`), Cumberland spruce (`#7fa074`), misty river teal (`#6a9b96`), Blue Ridge dusk (`#6e8ca0`), hilltop sunset rose (`#c47a74`), and walnut leather (`#946542`).
+Tightly locked to deep frontier tones: hollow pine-black (`#0d100d`), candlelit Kentucky parchment (`#ebe3d2`), campfire amber (`#d47a32`), fort torch ember (`#b8472e`), tarnished brass (`#d9a44e`), Cumberland hemlock (`#638556`), dark river pine (`#4f7a73`), twilight Blue Ridge slate (`#5e7a84`), burnt dusk clay (`#a85644`), and oiled walnut (`#875734`).
 
 ![Daniel Boone](preview.png)
 
@@ -28,20 +28,19 @@ omarchy theme update && omarchy theme refresh
 
 | Swatch | Role | Hex | Notes |
 |:------:|------|-----|-------|
-| ![#1a201b](https://placehold.co/20x20/1a201b/1a201b.png) | Background | `#1a201b` | Cumberland forest dusk |
-| ![#141915](https://placehold.co/20x20/141915/141915.png) | Dark Background | `#141915` | Midnight pine shadow |
-| ![#242d26](https://placehold.co/20x20/242d26/242d26.png) | Lighter Background | `#242d26` | Weathered timber surface |
-| ![#e4ddce](https://placehold.co/20x20/e4ddce/e4ddce.png) | Foreground | `#e4ddce` | Candlelit Kentucky parchment |
-| ![#8c9484](https://placehold.co/20x20/8c9484/8c9484.png) | Muted Foreground | `#8c9484` | Appalachian ridge mist |
-| ![#d9924c](https://placehold.co/20x20/d9924c/d9924c.png) | Accent | `#d9924c` | Campfire & lantern amber |
-| ![#c9614a](https://placehold.co/20x20/c9614a/c9614a.png) | Red | `#c9614a` | Torchlight ember & clay vermilion |
-| ![#d98245](https://placehold.co/20x20/d98245/d98245.png) | Orange | `#d98245` | Hearth fire & powder flash |
-| ![#dfb46b](https://placehold.co/20x20/dfb46b/dfb46b.png) | Yellow | `#dfb46b` | Tallow candlelight & brass compass |
-| ![#7fa074](https://placehold.co/20x20/7fa074/7fa074.png) | Green | `#7fa074` | Cumberland spruce & valley moss |
-| ![#6a9b96](https://placehold.co/20x20/6a9b96/6a9b96.png) | Cyan | `#6a9b96` | Misty twilight river teal |
-| ![#6e8ca0](https://placehold.co/20x20/6e8ca0/6e8ca0.png) | Blue | `#6e8ca0` | Appalachian Blue Ridge dusk |
-| ![#c47a74](https://placehold.co/20x20/c47a74/c47a74.png) | Magenta | `#c47a74` | Hilltop sunset rose |
-| ![#946542](https://placehold.co/20x20/946542/946542.png) | Brown | `#946542` | Walnut stock & powder horn |
+| ![#0d100d](https://placehold.co/20x20/0d100d/0d100d.png) | Background | `#0d100d` | Hollow pine-black ground |
+| ![#080a08](https://placehold.co/20x20/080a08/080a08.png) | Dark Background | `#080a08` | Appalachian hollow night |
+| ![#171d17](https://placehold.co/20x20/171d17/171d17.png) | Lighter Background | `#171d17` | Mossy stone & timber surface |
+| ![#ebe3d2](https://placehold.co/20x20/ebe3d2/ebe3d2.png) | Foreground | `#ebe3d2` | Candlelit Kentucky parchment |
+| ![#8b8f7f](https://placehold.co/20x20/8b8f7f/8b8f7f.png) | Muted Foreground | `#8b8f7f` | Appalachian ridge mist |
+| ![#d47a32](https://placehold.co/20x20/d47a32/d47a32.png) | Accent / Orange | `#d47a32` | Campfire & hearth flame |
+| ![#b8472e](https://placehold.co/20x20/b8472e/b8472e.png) | Red | `#b8472e` | Fort torch ember & iron rust |
+| ![#a85644](https://placehold.co/20x20/a85644/a85644.png) | Magenta | `#a85644` | Burnt clay & dusk horizon |
+| ![#d9a44e](https://placehold.co/20x20/d9a44e/d9a44e.png) | Yellow | `#d9a44e` | Tallow candlelight & tarnished brass |
+| ![#638556](https://placehold.co/20x20/638556/638556.png) | Green | `#638556` | Cumberland hemlock & valley spruce |
+| ![#4f7a73](https://placehold.co/20x20/4f7a73/4f7a73.png) | Cyan | `#4f7a73` | Deep misty river pine |
+| ![#5e7a84](https://placehold.co/20x20/5e7a84/5e7a84.png) | Blue | `#5e7a84` | Twilight Blue Ridge slate |
+| ![#875734](https://placehold.co/20x20/875734/875734.png) | Brown | `#875734` | Oiled walnut stock & buckskin |
 
 ## Wallpapers
 
