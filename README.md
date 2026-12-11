@@ -1,6 +1,6 @@
 # Daniel Boone
 
-A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), inspired by [Pax's Daniel Boone & The Cumberland Gap series](https://x.com/1776pax/status/2131213090796515689).
+A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), featuring artwork by **Pax** ([@1776pax](https://x.com/1776pax)) from [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), cropped to 16:9 and upscaled 4× via Real-ESRGAN to 4K+ (`4096×2304`).
 
 Tightly locked to deep frontier tones: hollow pine-black (`#0d100d`), candlelit Kentucky parchment (`#ebe3d2`), campfire amber (`#d47a32`), fort torch ember (`#b8472e`), tarnished brass (`#d9a44e`), Cumberland hemlock (`#638556`), dark river pine (`#4f7a73`), twilight Blue Ridge slate (`#5e7a84`), burnt dusk clay (`#a85644`), and oiled walnut (`#875734`).
 
@@ -77,7 +77,7 @@ All wallpapers are 16:9 framed and upscaled 4× via Real-ESRGAN (`realesrgan-x4p
 
 ## Credits
 
-All wallpaper artwork and palette inspiration is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689).
+All wallpaper artwork is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), 16:9 framed and upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to `4096×2304` (4K+).
 
 ## License
 
