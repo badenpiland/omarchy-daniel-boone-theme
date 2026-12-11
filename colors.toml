@@ -1,0 +1,44 @@
+# Daniel Boone — Cumberland Gap Frontier Theme for Omarchy (Dark)
+# Grounded in Appalachian twilight pine, river mist, Kentucky parchment,
+# campfire amber, torchlight vermilion, Blue Ridge slate, and sunset rose.
+
+mode                     = "dark"
+
+# Signal, selection and muted surfaces
+accent                   = "#d9924c"
+selection                = "#2f3d33"
+muted                    = "#5c665a"
+
+# Grounds — Cumberland forest shadow & weathered timber
+background               = "#1a201b"
+dark_background          = "#141915"
+darker_background        = "#0e120f"
+lighter_background       = "#242d26"
+
+# Foregrounds — candlelit Kentucky parchment & ridge mist
+foreground               = "#e4ddce"
+dark_foreground          = "#8c9484"
+light_foreground         = "#c7c0ad"
+bright_foreground        = "#f5f0e6"
+
+# Window borders — campfire amber into Cumberland pine
+hyprland_active_border   = "rgba(d9924cee) rgba(7fa074ee) 45deg"
+hyprland_inactive_border = "rgba(2f3d33cc)"
+
+# ANSI / semantic palette — sampled from the Cumberland Gap stills
+red                      = "#c9614a"  # torchlight ember & clay vermilion
+orange                   = "#d98245"  # hearth fire & powder flash
+yellow                   = "#dfb46b"  # tallow candlelight & brass compass
+green                    = "#7fa074"  # Cumberland spruce & valley moss
+cyan                     = "#6a9b96"  # misty twilight river teal
+blue                     = "#6e8ca0"  # Appalachian Blue Ridge dusk
+magenta                  = "#c47a74"  # hilltop sunset rose
+brown                    = "#946542"  # walnut stock & powder horn
+
+# Bright variants
+bright_red               = "#e0785f"  # bright fort torch ember
+bright_yellow            = "#f0cc86"  # bright candle flame
+bright_green             = "#9bb88e"  # sunlit canopy mist
+bright_cyan              = "#88b8b3"  # dawn river haze
+bright_blue              = "#8eaac0"  # high Blue Ridge haze
+bright_magenta           = "#dba099"  # sunset horizon blush
