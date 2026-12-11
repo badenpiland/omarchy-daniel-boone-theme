@@ -76,6 +76,10 @@ All wallpapers are 16:9 framed and upscaled 4× via Real-ESRGAN (`realesrgan-x4p
 
 ![Ridge Sunset](backgrounds/7-ridge-sunset.webp)
 
+## Credits
+
+All wallpaper artwork and palette inspiration is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689).
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Theme configuration is licensed under MIT (see [LICENSE](LICENSE)). Artwork credit belongs to [@1776pax](https://x.com/1776pax).
