@@ -1,6 +1,6 @@
 # Daniel Boone
 
-A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), featuring artwork by **Pax** ([@1776pax](https://x.com/1776pax)) from [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), remastered in 16:9 (16:10-safe) and upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to 5K+ (`5376×3024`).
+A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), featuring artwork by **Pax** ([@1776pax](https://x.com/1776pax)) from [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689) — remastered in **16:9 (16:10-safe)**, upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with a 35mm analog film grade.
 
 ![Daniel Boone](preview.png)
 
@@ -44,18 +44,18 @@ omarchy theme update && omarchy theme refresh
 
 Cycle backgrounds with `Super + Ctrl + Space` (or `omarchy theme bg next`).
 
-All wallpapers are 16:9 framed (16:10-safe) and upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to `5376×3024` (5K+ 16:9, 16:10-safe).
+All 8 wallpapers are remastered in **16:9 (16:10-safe)**, upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with subtle 35mm analog film grain, shadow depth, and optical focus falloff.
 
 | File | Resolution | Pipeline | Scene |
 |------|------------|----------|-------|
-| `backgrounds/0-cumberland-overlook.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Lone frontiersman standing on a mossy ridge overlooking misty Appalachian valleys at the Cumberland Gap. |
-| `backgrounds/1-river-campfire.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Glowing campfire beside a fog-shrouded twilight river flanked by dark hemlocks. |
-| `backgrounds/2-kentucky-map.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Candlelit parchment map of Kentucky with brass compass and powder horn on a dark walnut table. |
-| `backgrounds/3-fort-boonesborough.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Timber palisade of Fort Boonesborough reflected in still river water at misty dawn. |
-| `backgrounds/4-wilderness-road.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Covered wagons and riders pushing down the muddy Wilderness Road beneath forest sunbeams. |
-| `backgrounds/5-night-parley.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Nighttime campfire council framed by dark Blue Ridge silhouettes. |
-| `backgrounds/6-fort-ramparts.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Torchlit silhouettes keeping watch along the timber palisade amid drifting embers. |
-| `backgrounds/7-ridge-sunset.webp` | `5376×3024` (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× | Settlers gathered around a hilltop wooden cross beneath a dusty rose-coral Appalachian sunset. |
+| `backgrounds/0-cumberland-overlook.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Lone frontiersman standing on a mossy ridge overlooking misty Appalachian valleys at the Cumberland Gap. |
+| `backgrounds/1-river-campfire.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Glowing campfire beside a fog-shrouded twilight river flanked by dark hemlocks. |
+| `backgrounds/2-kentucky-map.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Candlelit parchment map of Kentucky with brass compass and powder horn on a dark walnut table. |
+| `backgrounds/3-fort-boonesborough.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Timber palisade of Fort Boonesborough reflected in still river water at misty dawn. |
+| `backgrounds/4-wilderness-road.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Covered wagons and riders pushing down the muddy Wilderness Road beneath forest sunbeams. |
+| `backgrounds/5-night-parley.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Nighttime campfire council framed by dark Blue Ridge silhouettes. |
+| `backgrounds/6-fort-ramparts.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Torchlit silhouettes keeping watch along the timber palisade amid drifting embers. |
+| `backgrounds/7-ridge-sunset.webp` | **`5376×3024`** (5K+ 16:9, 16:10-safe) | Real-ESRGAN 4× + 35mm grade | Settlers gathered around a hilltop wooden cross beneath a dusty rose-coral Appalachian sunset. |
 
 ![Cumberland Overlook](backgrounds/0-cumberland-overlook.webp)
 
@@ -75,7 +75,7 @@ All wallpapers are 16:9 framed (16:10-safe) and upscaled 4× via Real-ESRGAN (`r
 
 ## Credits
 
-All wallpaper artwork is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), remastered in 16:9 (16:10-safe) and upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to `5376×3024` (5K+).
+All wallpaper artwork is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), remastered in 16:9 (16:10-safe), upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with a 35mm analog film grade.
 
 ## License
 
