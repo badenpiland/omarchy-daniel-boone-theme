@@ -1,6 +1,6 @@
 # Daniel Boone
 
-A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), featuring artwork by **Pax** ([@1776pax](https://x.com/1776pax)) from [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689) — remastered in **16:9 (16:10-safe)**, upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with a 35mm analog film grade.
+A deep **Appalachian frontier** theme for [Omarchy](https://omarchy.org/), featuring 8 wallpapers remastered in **16:9 (16:10-safe)**, upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with a 35mm analog film grade.
 
 ![Daniel Boone](preview.png)
 
@@ -73,10 +73,6 @@ All 8 wallpapers are remastered in **16:9 (16:10-safe)**, upscaled 4× via Real-
 
 ![Ridge Sunset](backgrounds/7-ridge-sunset.webp)
 
-## Credits
-
-All wallpaper artwork is by **Pax** ([@1776pax](https://x.com/1776pax)) from the original X post: [Daniel Boone & The Cumberland Gap](https://x.com/1776pax/status/2131213090796515689), remastered in 16:9 (16:10-safe), upscaled 4× via Real-ESRGAN (`realesrgan-x4plus`) to **5K+ (`5376×3024`)**, and finished with a 35mm analog film grade.
-
 ## License
 
-Theme configuration is licensed under MIT (see [LICENSE](LICENSE)). Artwork credit belongs to [@1776pax](https://x.com/1776pax).
+Theme configuration is licensed under MIT (see [LICENSE](LICENSE)). Original wallpaper artwork credited to @1776pax.
